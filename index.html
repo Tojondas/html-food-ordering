@@ -1,90 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Little Cloud Kitchen</title>
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Cloud Kitchen</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1 style="background-color: aquamarine;">Welcome to Little Cloud Kitchen</h1>
-        <img src="https://ca-times.brightspotcdn.com/dims4/default/5d482c5/2147483647/strip/true/crop/780x520+0+0/resize/1200x800!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ffd%2F77%2Fb1e780694f5f96575c91e088b215%2Ffo-sofi-food-v3.gif" alt="Little Cloud Kitchen Logo" style="width: 40%; height: 40%;">
-        <p style="color: blanchedalmond;">Your food journey begins here. and order now food and enjoy eat thank you❤️😊🍟</p>
-        <nav>
-            <ul style="background-color: rgb(255, 23, 10);">
-                <li><a href="/home">Home</a></li>
-                <li><a href="/home">Account</a></li>
-                <li><a href="/home">Contact</a></li>
-            </ul>
-        </nav>
+  <div class="nav-wrap">
+    <nav>
+      <a href="#home" class="brand">Little Cloud Kitchen</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="cart-open-btn" class="cart-trigger" type="button" aria-label="Open Cart">
+          🛒 Cart <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="container">
+    <header id="home" class="hero">
+      <span class="hero-badge">Fresh &bull; Hot &bull; Fast Delivery</span>
+      <h1>Welcome to Little Cloud Kitchen</h1>
+      <p>Your food journey begins here. Order your favorite freshly cooked meal now and enjoy every bite! ❤️🍟</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Explore Menu</a>
+        <a href="#about" class="btn-secondary">About Us</a>
+      </div>
+      <img
+        src="https://ca-times.brightspotcdn.com/dims4/default/5d482c5/2147483647/strip/true/crop/780x520+0+0/resize/1200x800!/format/webp/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ffd%2F77%2Fb1e780694f5f96575c91e088b215%2Ffo-sofi-food-v3.gif"
+        alt="Little Cloud Kitchen Logo"
+      >
     </header>
-<hr>
-    <section>
-        <h2 style="color: beige;">About Us</h2>
-        <p style="color: azure;">Little Cloud Kitchen is a place where culinary dreams come true. We offer a wide range of delicious dishes made with love and care.</p>
+
+    <section id="about" class="about">
+      <h2>About Us</h2>
+      <p>Little Cloud Kitchen is a place where culinary dreams come true. We offer delicious dishes made fresh to order with love and care.</p>
+      <div class="highlights">
+        <div class="highlight-item">🔥 Cooked Fresh to Order</div>
+        <div class="highlight-item">⚡ 25-Min Express Delivery</div>
+        <div class="highlight-item">⭐ Top-Rated Cloud Kitchen</div>
+      </div>
     </section>
-<main>
-    <caption><h1 style="color: rgb(251, 255, 0);">Our Menu 😍</h1></caption>
-   <table>
-    <tr style="background-color: rgb(248, 7, 7);">
-        <th style="color: rgb(255, 255, 255);">Dish</th>
-        <th  style="color: rgb(255, 255, 255);">Description</th>
-        <th  style="color: rgb(255, 255, 255);">Price</th>
-        <th  style="color: rgb(255, 255, 255);">Order Now</th>
-    </tr>
-    </tr>
-<tr>
-    <th style="color: rgb(255, 43, 43);">
-    <span style="background-color: rgb(255, 255, 255);">Pizza</span>
-    </th>
-    <th style="color: rgb(255, 255, 255);">its food to good and delicious this  pizza length 8.5 medium.🍕</th>
-    <th style="color: rgb(255, 255, 255);">₹200</th>
-    <th style="background-color: rgb(255, 96, 96);"><a href="/pizza.html"><button style="background-color: aquamarine;" ><h3>Order Now</h3></button></a></th>
-</tr>
 
-<tr>
-    <th style="color: rgb(255, 43, 43);">
-    <span style="background-color: rgb(255, 255, 255);">Burger</span>
-    </th>
-    <th style="color: rgb(255, 255, 255);">its food to good and delicious this  burger length 8.5 medium.🍔</th>
-    <th style="color: rgb(253, 253, 253);">₹200</th>
-  <th style="background-color: rgb(255, 0, 0);"> <a href="/burger.html"  ><button style="background-color: aquamarine;" ><h3>Order Now</h3></button></a></th>
-</tr>
+    <main id="menu" class="menu-section">
+      <div class="menu-header">
+        <h2>Our Menu 😍</h2>
+        <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="mains">Mains</button>
+          <button class="filter-btn" type="button" data-filter="sides">Sides</button>
+        </div>
+      </div>
 
-<tr>
-    <th style="color: rgb(255, 43, 43);">
-    <span style="background-color: rgb(255, 255, 255);">French Fries</span>
-    </th>
-    <th style="color: rgb(255, 255, 255);">its food to good and delicious this  and crunchy French Fries.🍟</th>
-    <th style="color: rgb(222, 255, 228);">₹200</th>
-      <th style="background-color: rgb(255, 0, 0);"><a href="/French Fry.html"><button style="background-color: aquamarine;" ><h3>Order Now</h3></button></a></th>
-</tr>
+      <div class="menu-grid">
+        <article class="dish-card" data-category="mains">
+          <img
+            class="dish-img"
+            src="https://b.zmtcdn.com/data/pictures/9/19937569/51e2e8230a40752b7018f7367fa13dfa_o2_featured_v2.jpg"
+            alt="Pizza"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3 class="dish-name">Pizza</h3>
+              <span class="dish-rating">★ 4.8</span>
+            </div>
+            <p class="dish-desc">Fresh, hot, and delicious 8.5-inch medium pizza with melted cheese. 🍕</p>
+            <div class="dish-footer">
+              <span class="price">₹200</span>
+              <div class="card-actions">
+                <button class="add-btn" type="button" data-id="pizza" data-name="Pizza" data-price="200">+ Cart</button>
+                <a class="order-btn" href="pizza.html">Order</a>
+              </div>
+            </div>
+          </div>
+        </article>
 
-<tr>
-    <th style="color: rgb(255, 43, 43);">
-    <span style="background-color: rgb(255, 255, 255);">Fry Chicken Leg</span>
-    </th>
-    <th style="color: rgb(255, 255, 255);">its food to good and delicious this  hot leg fry order now .🍗</th>
-    <th style="color: rgb(254, 255, 255);">₹200</th>
-      <th style="background-color: rgb(255, 0, 0);"><a href="/Fry Chicken Leg.html" ><button style="background-color: aquamarine;" ><h3>Order Now</h3></button></a></th>
-</tr>
-   </table>
-</main>
-<hr>
- 
-<footer style="color: blanchedalmond;">
+        <article class="dish-card" data-category="mains">
+          <img
+            class="dish-img"
+            src="https://t4.ftcdn.net/jpg/02/44/61/19/360_F_244611927_yrh0ZIYwOGTDurVnCMAt7Cq8DR4sBkB0.jpg"
+            alt="Burger"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3 class="dish-name">Burger</h3>
+              <span class="dish-rating">★ 4.7</span>
+            </div>
+            <p class="dish-desc">Juicy and delicious 8.5-inch medium burger stacked with fresh toppings. 🍔</p>
+            <div class="dish-footer">
+              <span class="price">₹200</span>
+              <div class="card-actions">
+                <button class="add-btn" type="button" data-id="burger" data-name="Burger" data-price="200">+ Cart</button>
+                <a class="order-btn" href="burger.html">Order</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="sides">
+          <img
+            class="dish-img"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtQU2Pf3U32qKKJLQB0tY83xthaYEYTatRw&s"
+            alt="French Fries"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3 class="dish-name">French Fries</h3>
+              <span class="dish-rating">★ 4.6</span>
+            </div>
+            <p class="dish-desc">Crispy, golden, and crunchy French Fries seasoned to perfection. 🍟</p>
+            <div class="dish-footer">
+              <span class="price">₹200</span>
+              <div class="card-actions">
+                <button class="add-btn" type="button" data-id="fries" data-name="French Fries" data-price="200">+ Cart</button>
+                <a class="order-btn" href="French Fry.html">Order</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="sides">
+          <img
+            class="dish-img"
+            src="https://engxv9rxsd7.exactdn.com/wp-content/uploads/2024/04/Buttermilk-Fried-Chicken-Drumsticks.jpg?strip=all&lossy=1&ssl=1"
+            alt="Fry Chicken Leg"
+          >
+          <div class="dish-body">
+            <div class="dish-top">
+              <h3 class="dish-name">Fry Chicken Leg</h3>
+              <span class="dish-rating">★ 4.9</span>
+            </div>
+            <p class="dish-desc">Hot and crispy buttermilk fried chicken leg, cooked fresh. 🍗</p>
+            <div class="dish-footer">
+              <span class="price">₹200</span>
+              <div class="card-actions">
+                <button class="add-btn" type="button" data-id="chicken" data-name="Fry Chicken Leg" data-price="200">+ Cart</button>
+                <a class="order-btn" href="Fry Chicken Leg.html">Order</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div id="cart-backdrop" class="cart-backdrop"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Cart">
+    <div class="cart-head">
+      <h3>Your Order</h3>
+      <button id="cart-close-btn" class="close-btn" type="button" aria-label="Close Cart">&times;</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty">Your cart is empty. Add something delicious!</p>
+    </div>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-price">₹0</span>
+      </div>
+      <button id="checkout-btn" class="checkout-btn" type="button" disabled>Place Order</button>
+    </div>
+  </aside>
+
+  <footer id="contact">
     <p>&copy; 2025 Little Cloud Kitchen. All rights reserved.</p>
     <p>For any queries, please contact us at <a href="mailto:tojondas22@gmail.com">tojondas22@gmail.com</a></p>
-</footer>
+  </footer>
 
+  <script src="script.js"></script>
 </body>
-
-<script src="script.js"></script>
-
 </html>

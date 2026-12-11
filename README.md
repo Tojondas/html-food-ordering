@@ -1,51 +1,47 @@
-# Little Cloud Kitchen - Order Website 🍕🍔🍟
+# Little Cloud Kitchen 🍕🍔🍟
+
+A simple food ordering website built for **Little Cloud Kitchen** using clean HTML and CSS.
 
 ## 👨‍💻 Developer
-**Name:** Tojon Das  
-**Project Date:** July 2025  
-**Level:** Beginner  
-**Languages Used:** HTML only
+- **Name:** Tojon Das
+- **Project Date:** July 2025
+- **Tech Stack:** HTML5 & CSS3
 
 ---
 
-## 📖 Project Description
+## 📖 About the Project
 
-This is a simple **food order website** created using only **HTML** for beginner-level practice.
+This project simulates a basic online food ordering flow where customers can browse the menu, place an order, rate their experience, and view a thank-you feedback page.
 
-The website is designed for a fictional food brand called **Little Cloud Kitchen**, where users can:
-- View a welcome message and food menu
-- See the list of dishes like Pizza, Burger, French Fries, etc.
-- Click **"Order Now"** to place an order
-- Get a **thank-you confirmation page** after ordering
-- Submit feedback by rating their experience
-- View developer contact info and friendly images
-
----
-
+### What Users Can Do
+- View the welcome page, brand info, and food menu
+- Browse dishes (Pizza, Burger, French Fries, Fry Chicken Leg) with prices
+- Click **Order Now** to go to the order confirmation page
+- Rate their meal experience (1–5 stars) and submit feedback
+- View the feedback thank-you page with video and contact details
 
 ---
 
-## 💡 Features Implemented
-- Static menu display with dishes, prices, and order buttons
-- Order confirmation page with a custom message and image
-- Feedback form using checkboxes
-- Developer email for contact
-- Friendly footer with images
+## ✨ Features
+- Responsive card & menu table layout
+- Dish-specific order confirmation pages
+- Interactive 5-star rating form (built with pure CSS)
+- Feedback page with embedded video
+- Direct email contact (`mailto:tojondas22@gmail.com`)
 
 ---
 
-## 📂 Files and Screenshots
-
-The project contains:
-- Multiple HTML pages (e.g., Home, Order, Thank You)
-- Embedded images of food and happy customers
-- Simple visual layout using basic HTML tags like `<table>`, `<img>`, `<form>`, etc.
+## 📂 Project Files
+- `index.html` — Home page with navigation, about section, and menu table
+- `pizza.html`, `burger.html`, `French Fry.html`, `Fry Chicken Leg.html` — Order confirmation & rating pages
+- `feedback.html` — Thank-you page with feedback video
+- `style.css` / `script.js` — Additional styling and scripts
 
 ---
 
 ## 📩 Contact
 
-For any queries or suggestions, please contact:  
+For any queries or suggestions, feel free to reach out:  
 📧 [tojondas22@gmail.com](mailto:tojondas22@gmail.com)
 
 ---

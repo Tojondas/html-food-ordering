@@ -1,33 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Order Complete  </title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Complete - Little Cloud Kitchen</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f7f5f2;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: #fff;
+      width: 100%;
+      max-width: 440px;
+      padding: 32px 28px;
+      border-radius: 14px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e8f8ee;
+      color: #16803c;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 8px;
+      color: #111;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .order-img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      border-radius: 10px;
+      margin: 0 auto 18px;
+      display: block;
+    }
+
+    .meal-note {
+      font-size: 15px;
+      font-weight: 500;
+      color: #333;
+      margin-bottom: 22px;
+    }
+
+    .rating-box {
+      border-top: 1px solid #eee;
+      padding-top: 20px;
+    }
+
+    .rating-title {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    .stars {
+      display: inline-flex;
+      flex-direction: row-reverse;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .stars input {
+      display: none;
+    }
+
+    .stars label {
+      font-size: 32px;
+      color: #d4d4d8;
+      cursor: pointer;
+      transition: color 0.15s ease;
+      line-height: 1;
+    }
+
+    .stars input:checked ~ label,
+    .stars label:hover,
+    .stars label:hover ~ label {
+      color: #f59e0b;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 12px;
+      background-color: rgb(238, 45, 45);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: rgb(212, 34, 34);
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    footer a {
+      color: rgb(238, 45, 45);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 <body>
+
+  <main class="card">
+    <span class="badge">Order Confirmed</span>
     <h1>Thank you for your order!</h1>
-    <p>Your order has been successfully placed.</p>
-<img width="100" height="200" src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtQU2Pf3U32qKKJLQB0tY83xthaYEYTatRw&s" alt ='Order Complete' style="width: 100%; height: auto;">
+    <p class="subtitle">Your order has been successfully placed and is being prepared.</p>
 
-<p>We hope you enjoy your meal!</p>
-<p>For any queries, please contact us at <a href="tojondas22@gmail.com">tojondas22@gmail.com</a></p>
+    <img
+      class="order-img"
+      src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtQU2Pf3U32qKKJLQB0tY83xthaYEYTatRw&s"
+      alt="Order Complete"
+    >
 
+    <p class="meal-note">We hope you enjoy your meal!</p>
 
-<form action = "/submit"  method="post">
-    <label for ="rate">Rate your experience:</label>
-    <input type="checkbox" id="rate" name="rate" value="1">
-    <input type="checkbox" id="rate" name="rate" value="2">
-        <input type="checkbox" id="rate" name="rate" value="3">
-            <input type="checkbox" id="rate" name="rate" value="4">
-                <input type="checkbox" id="rate" name="rate" value="5">
+    <form class="rating-box" action="feedback.html" method="get">
+      <span class="rating-title">Rate your experience</span>
 
+      <div class="stars">
+        <input type="radio" id="rate-5" name="rate" value="5" required>
+        <label for="rate-5" title="5 stars">★</label>
 
-         
-</form>
-<br>
- 
- <a href="/feedback.html">  <button style="background-color:  rgb(238, 45, 45); color: white;" type="submit">Submit</button></a>
+        <input type="radio" id="rate-4" name="rate" value="4">
+        <label for="rate-4" title="4 stars">★</label>
+
+        <input type="radio" id="rate-3" name="rate" value="3">
+        <label for="rate-3" title="3 stars">★</label>
+
+        <input type="radio" id="rate-2" name="rate" value="2">
+        <label for="rate-2" title="2 stars">★</label>
+
+        <input type="radio" id="rate-1" name="rate" value="1">
+        <label for="rate-1" title="1 star">★</label>
+      </div>
+
+      <button class="submit-btn" type="submit">Submit</button>
+    </form>
+    <p style="margin-top: 14px; font-size: 13px;"><a href="index.html" style="color: #555; text-decoration: none; font-weight: 600;">&larr; Back to Menu</a></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Little Cloud Kitchen. All rights reserved.</p>
+    <p>For any queries, please contact us at <a href="mailto:tojondas22@gmail.com">tojondas22@gmail.com</a></p>
+  </footer>
 
 </body>
 </html>
